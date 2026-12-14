@@ -1,4 +1,4 @@
-# Campus Runner Website – Seitenstruktur (Entwurf)
+# Campus Runner Website – Seitenstruktur
 
 ## Absprachen
 
