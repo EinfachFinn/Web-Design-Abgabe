@@ -12,6 +12,9 @@
   - Finn: Mitlaufen
   - Final-Check: Finn
 
+## Ressourcen
+Campus Runner Drive Ordner: https://drive.google.com/drive/folders/1BCbrgpWcqdTDsniIru4SIJdO6tugyJBb?usp=drive_link
+
 ## Rahmen der Hausarbeit
 
 Ihr studiert alle vier GIE, und Campus Runner zählt als euer Startup-Projekt. Damit nutzt ihr die GIE-Alternative: eine Website, auf der ihr euer eigenes Produkt oder Startup vorstellt. Alle Seiten müssen einheitlich gestaltet sein, gemeinsame Stile dürfen in einer CSS-Datei liegen.
