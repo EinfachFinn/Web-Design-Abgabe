@@ -1,0 +1,28 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Code Editors & IDEs
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*~
+
+# Logs & Environment
+*.log
+.env
+
+# Optional: CSS Preprocessors & Basic Tooling (e.g., Sass, Live Server)
+.sass-cache/
+*.css.map
+node_modules/
