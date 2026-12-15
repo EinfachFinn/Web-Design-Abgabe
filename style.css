@@ -1,0 +1,1202 @@
+
+/* ========================================
+   01 - Schriftarten
+   ======================================== */
+
+@font-face {
+  font-family: "Cargan";
+  src: local("Cargan-Regular");
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Cargan";
+  src: local("Cargan-Medium");
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: "Cargan";
+  src: local("Cargan-Bold");
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: "Cargan";
+  src: local("Cargan-ExtraBold");
+  font-weight: 800;
+}
+
+
+/* ========================================
+   02 - Farben und Designvariablen
+   ======================================== */
+
+:root {
+  --farbe-schwarz: #111111;
+  --farbe-weiss: #ffffff;
+  --farbe-hellgrau: #f3f3f3;
+  --farbe-grau: #595959;
+  --farbe-linie: #dddddd;
+
+  --schrift-ueberschrift: "Cargan", Georgia, serif;
+  --schrift-text: Arial, Helvetica, sans-serif;
+
+  --seitenbreite: 1280px;
+  --seitenabstand: 5%;
+  --abschnittsabstand: 4rem;
+}
+
+
+/* ========================================
+   03 - Allgemeine Grundlagen
+   ======================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 9rem;
+}
+
+body {
+  margin: 0;
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+
+  font-family: var(--schrift-text);
+  font-size: 1rem;
+  line-height: 1.6;
+
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-areas:
+    "header"
+    "main"
+    "footer";
+  grid-template-rows: auto 1fr auto;
+}
+
+main {
+  grid-area: main;
+  min-width: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+figure {
+  margin: 0;
+}
+
+figcaption {
+  font-size: 0.75rem;
+  color: var(--farbe-grau);
+  margin-top: 0.5rem;
+}
+
+a {
+  color: inherit;
+}
+
+
+/* ========================================
+   04 - Typografie
+   ======================================== */
+
+h1,
+h2,
+h3 {
+  font-family: var(--schrift-ueberschrift);
+  font-weight: 700;
+  line-height: 1.1;
+
+  margin-top: 0;
+  margin-bottom: 1.25rem;
+}
+
+h1 {
+  font-size: 3rem;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 2.3rem;
+  font-weight: 800;
+}
+
+h3 {
+  font-size: 1.4rem;
+}
+
+p {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.zusatztext {
+  font-size: 0.875rem;
+  color: var(--farbe-grau);
+}
+
+
+/* ========================================
+   05 - Allgemeine Layouts
+   ======================================== */
+
+.container {
+  width: 90%;
+  max-width: var(--seitenbreite);
+  margin: 0 auto;
+}
+
+main > section {
+  padding-top: var(--abschnittsabstand);
+  padding-bottom: var(--abschnittsabstand);
+}
+
+.zweispaltig {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: center;
+  gap: 2rem;
+}
+
+.hintergrund-hell {
+  background-color: var(--farbe-hellgrau);
+}
+
+.hintergrund-dunkel {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+.hintergrund-akzent {
+  background-color: var(--farbe-hellgrau);
+}
+
+
+/* ========================================
+   06 - Header
+   ======================================== */
+
+.kopfzeile {
+  grid-area: header;
+
+  position: sticky;
+  top: 0;
+  z-index: 10;
+
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  padding: 1rem var(--seitenabstand);
+}
+
+.logo {
+  display: block;
+
+  font-family: var(--schrift-ueberschrift);
+  font-size: 1.5rem;
+  font-weight: 800;
+
+  text-decoration: none;
+}
+
+.logo img {
+  width: 115px;
+  height: auto;
+}
+
+
+/* ========================================
+   07 - Navigation
+   ======================================== */
+
+.hauptnavigation ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+
+  gap: 0.5rem 1.25rem;
+
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hauptnavigation a {
+  display: inline-block;
+
+  padding: 0.5rem 0;
+
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+
+  border-bottom: 2px solid transparent;
+}
+
+.hauptnavigation a:hover {
+  border-bottom-color: var(--farbe-grau);
+}
+
+.hauptnavigation a.aktiv {
+  border-bottom-color: var(--farbe-schwarz);
+}
+
+
+/* ========================================
+   08 - Buttons und Textlinks
+   ======================================== */
+
+.button {
+  display: inline-block;
+
+  padding: 0.9rem 1.6rem;
+
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+
+  border: 2px solid var(--farbe-schwarz);
+  border-radius: 2rem;
+
+  font-family: var(--schrift-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover {
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+}
+
+.button-hell {
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+  border-color: var(--farbe-weiss);
+}
+
+.button-hell:hover {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+.button-sekundaer {
+  background-color: transparent;
+  color: inherit;
+  border-color: currentColor;
+}
+
+.button-sekundaer:hover {
+  background-color: var(--farbe-hellgrau);
+  color: var(--farbe-schwarz);
+}
+
+.textlink {
+  display: inline-block;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.textlink:hover {
+  color: var(--farbe-grau);
+}
+
+
+/* ========================================
+   09 - Startseite: Einstieg / Hero
+   ======================================== */
+
+#einstieg {
+  width: 94%;
+  max-width: 1600px;
+
+  margin: 0 auto;
+
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
+.hero-bilder {
+  position: relative;
+
+  min-height: 540px;
+
+  display: flex;
+  align-items: flex-end;
+
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.hero-inhalt {
+  position: relative;
+  z-index: 2;
+
+  width: 100%;
+  padding: 2rem 1.5rem 5rem;
+}
+
+.hero-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+
+  margin-bottom: 1rem;
+}
+
+.hero-inhalt h1 {
+  max-width: 850px;
+
+  font-size: 3.2rem;
+  font-weight: 800;
+
+  text-transform: uppercase;
+  line-height: 1.02;
+
+  margin-bottom: 1.5rem;
+}
+
+.hero-beschreibung {
+  max-width: 500px;
+  font-size: 1.05rem;
+  margin-bottom: 1.75rem;
+}
+
+
+/* ========================================
+   10 - Startseite: Automatischer Bildwechsel
+   ======================================== */
+
+.karussell {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  overflow: hidden;
+}
+
+.karussell img {
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+
+  opacity: 0;
+
+  animation: bildwechsel 20s infinite;
+}
+
+
+/* Erstes Bild als durchgehender Hintergrund */
+
+.karussell img:nth-child(1) {
+  opacity: 1;
+  animation: none;
+}
+
+.karussell img:nth-child(2) {
+  animation-delay: 4s;
+}
+
+.karussell img:nth-child(3) {
+  animation-delay: 9s;
+}
+
+.karussell img:nth-child(4) {
+  animation-delay: 14s;
+}
+
+
+/* Sanfte Überblendung der Bilder */
+
+@keyframes bildwechsel {
+
+  0% {
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 1;
+  }
+
+  30% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
+
+}
+
+
+/* Dunkler Verlauf für lesbare Schrift */
+
+.hero-bilder::after {
+  content: "";
+
+  position: absolute;
+
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+
+  z-index: 1;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.92),
+    rgba(0, 0, 0, 0.65) 45%,
+    rgba(0, 0, 0, 0.12)
+  );
+
+  pointer-events: none;
+}
+
+
+/* ========================================
+   11 - Startseite: Pause-Funktion
+   ======================================== */
+
+/* Checkbox bleibt per Tastatur erreichbar */
+
+#bildwechsel-pause {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.pause-button {
+  position: absolute;
+
+  right: 1.5rem;
+  bottom: 1.5rem;
+
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+
+  padding: 0.7rem 1rem;
+
+  background-color: rgba(0, 0, 0, 0.75);
+  color: var(--farbe-weiss);
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 2rem;
+
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.pause-symbol {
+  display: block;
+
+  width: 12px;
+  height: 14px;
+
+  border-left: 4px solid var(--farbe-weiss);
+  border-right: 4px solid var(--farbe-weiss);
+}
+
+#bildwechsel-pause:checked ~ .karussell img {
+  animation-play-state: paused;
+}
+
+#bildwechsel-pause:checked ~ .pause-button {
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+}
+
+#bildwechsel-pause:checked ~ .pause-button .pause-symbol {
+  width: 0;
+  height: 0;
+
+  border-top: 7px solid transparent;
+  border-bottom: 7px solid transparent;
+  border-left: 11px solid var(--farbe-schwarz);
+  border-right: 0;
+}
+
+#bildwechsel-pause:focus-visible ~ .pause-button {
+  outline: 3px solid var(--farbe-weiss);
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   12 - Startseite: Unsere Mission
+   ======================================== */
+
+#mission {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.mission-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.mission-text {
+  max-width: 540px;
+}
+
+.mission-hervorhebung {
+  font-family: var(--schrift-ueberschrift);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+
+  margin-top: 1.5rem;
+}
+
+.mission-bilder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.mission-bilder figure:first-child {
+  margin-top: 2rem;
+}
+
+.mission-bilder img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+
+/* ========================================
+   13 - Startseite: So funktioniert's
+   ======================================== */
+
+#so-funktionierts {
+  background-color: var(--farbe-hellgrau);
+}
+
+.ablauf-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.ablauf-bild img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.ablauf-text h2 {
+  margin-bottom: 2rem;
+}
+
+.ablauf-punkt {
+  margin-bottom: 1.5rem;
+}
+
+.ablauf-punkt h3 {
+  margin-bottom: 0.4rem;
+}
+
+.ablauf-punkt p {
+  margin-bottom: 0;
+}
+
+.ablauf-text .button {
+  margin-top: 0.75rem;
+}
+
+
+/* ========================================
+   14 - Startseite: Campus Runner in Zahlen
+   ======================================== */
+
+#zahlen {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+#zahlen h2 {
+  margin-bottom: 2.5rem;
+}
+
+.zahlen-bilder {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.zahlen-bilder figure:first-child {
+  grid-column: 1 / -1;
+}
+
+.zahlen-bilder img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.zahlen-bilder figure:first-child img {
+  aspect-ratio: 16 / 10;
+}
+
+.zahlen-bilder figcaption {
+  color: #cccccc;
+}
+
+.zahlenraster {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 2rem 1.5rem;
+
+  margin-bottom: 2.5rem;
+}
+
+.zahlenkarte {
+  min-width: 0;
+}
+
+.zahl {
+  display: block;
+
+  font-family: var(--schrift-ueberschrift);
+  font-size: 2.7rem;
+  font-weight: 800;
+  line-height: 1.1;
+
+  margin-bottom: 0.75rem;
+}
+
+.zahlenkarte p {
+  max-width: 260px;
+
+  font-size: 0.95rem;
+  color: #dddddd;
+
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   15 - Startseite: Community-Zitat
+   ======================================== */
+
+#stimme {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+
+  background-color: var(--farbe-weiss);
+}
+
+#stimme .container {
+  max-width: 1000px;
+}
+
+#stimme h2 {
+  font-family: var(--schrift-text);
+  font-size: 0.9rem;
+  font-weight: 700;
+
+  color: var(--farbe-grau);
+
+  margin-bottom: 2rem;
+}
+
+blockquote {
+  margin: 0;
+}
+
+#stimme blockquote p {
+  font-family: var(--schrift-ueberschrift);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.zitatquelle {
+  font-size: 0.9rem;
+  color: var(--farbe-grau);
+
+  margin-top: 1.5rem;
+}
+
+
+/* ========================================
+   16 - Allgemeine Karten für Unterseiten
+   ======================================== */
+
+.karten {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.karte {
+  background-color: var(--farbe-hellgrau);
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.karte img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.karteninhalt {
+  padding: 1.5rem;
+}
+
+.karteninhalt p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   17 - Allgemeine Events
+   ======================================== */
+
+.eventliste {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.eventkarte {
+  display: flex;
+  flex-direction: column;
+
+  gap: 1rem;
+  padding: 1.5rem;
+
+  background-color: var(--farbe-hellgrau);
+  border-radius: 0.75rem;
+}
+
+.eventkarte img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.eventdatum {
+  font-weight: 700;
+  color: var(--farbe-grau);
+}
+
+.eventkarte p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* ========================================
+   18 - Allgemeine Unterseiten
+   ======================================== */
+
+.seitenkopf {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+.seitenkopf p {
+  max-width: 45rem;
+}
+
+.seitenkopf .button,
+.hintergrund-dunkel .button {
+  background-color: var(--farbe-weiss);
+  color: var(--farbe-schwarz);
+  border-color: var(--farbe-weiss);
+}
+
+.seitenkopf .button:hover,
+.hintergrund-dunkel .button:hover {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+.inhaltstext {
+  max-width: 50rem;
+}
+
+.inhaltstext ul,
+.inhaltstext ol {
+  padding-left: 1.5rem;
+}
+
+.inhaltstext li {
+  margin-bottom: 0.5rem;
+}
+
+
+/* ========================================
+   19 - Footer
+   ======================================== */
+
+.fusszeile {
+  grid-area: footer;
+
+  background-color: var(--farbe-hellgrau);
+  color: var(--farbe-schwarz);
+
+  padding: 3rem var(--seitenabstand) 1.5rem;
+}
+
+.footer-inhalt {
+  max-width: var(--seitenbreite);
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.footer-logo img {
+  width: 125px;
+  height: auto;
+}
+
+.fusszeile h2,
+.fusszeile h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.fusszeile p,
+.fusszeile li {
+  font-size: 0.9rem;
+}
+
+.kanaele {
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+  overflow-wrap: anywhere;
+}
+
+.kanaele li {
+  margin-bottom: 0.5rem;
+}
+
+.fusszeile a:hover {
+  color: var(--farbe-grau);
+}
+
+.footer-unten {
+  max-width: var(--seitenbreite);
+
+  margin: 2.5rem auto 0;
+  padding-top: 1.5rem;
+
+  border-top: 1px solid #cccccc;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 1.5rem;
+
+  font-size: 0.8rem;
+}
+
+.footer-unten p {
+  margin: 0;
+}
+
+.partnerlogos {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.partnerlogos img {
+  max-width: 120px;
+  max-height: 60px;
+  object-fit: contain;
+}
+
+
+/* ========================================
+   20 - Barrierefreiheit
+   ======================================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .karussell img {
+    animation: none;
+    opacity: 0;
+  }
+
+  .karussell img:first-child {
+    opacity: 1;
+  }
+
+  #bildwechsel-pause,
+  .pause-button {
+    display: none;
+  }
+
+}
+
+
+/* ========================================
+   21 - Responsive Design
+   Desktop und größere Bildschirme
+   ======================================== */
+
+@media (width > 700px) {
+
+  :root {
+    --abschnittsabstand: 6rem;
+  }
+
+  html {
+    scroll-padding-top: 7rem;
+  }
+
+  h1 {
+    font-size: 4.5rem;
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+
+  h3 {
+    font-size: 1.6rem;
+  }
+
+
+  /* Header */
+
+  .kopfzeile {
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding-top: 1.25rem;
+    padding-bottom: 1.25rem;
+  }
+
+  .logo img {
+    width: 145px;
+  }
+
+  .hauptnavigation ul {
+    gap: 2rem;
+  }
+
+
+  /* Einstieg */
+
+  .hero-bilder {
+    min-height: 650px;
+    min-height: 72vh;
+
+    border-radius: 1.25rem;
+  }
+
+  .hero-inhalt {
+    padding: 4rem 5%;
+  }
+
+  .hero-inhalt h1 {
+    font-size: 5.5rem;
+    font-size: clamp(3.5rem, 6vw, 6rem);
+
+    max-width: 850px;
+  }
+
+  .hero-beschreibung {
+    font-size: 1.15rem;
+  }
+
+  .hero-bilder::after {
+    background: linear-gradient(
+      90deg,
+      rgba(0, 0, 0, 0.85),
+      rgba(0, 0, 0, 0.60) 45%,
+      rgba(0, 0, 0, 0.05)
+    );
+  }
+
+  .pause-button {
+    right: 2rem;
+    bottom: 2rem;
+  }
+
+
+  /* Allgemeine Layouts */
+
+  .zweispaltig {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+
+  /* Mission */
+
+  #mission {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+  }
+
+  .mission-layout {
+    grid-template-columns: 1fr 1.1fr;
+    gap: 4rem;
+  }
+
+  .mission-bilder {
+    gap: 1rem;
+  }
+
+  .mission-bilder figure:first-child {
+    margin-top: 3.5rem;
+  }
+
+  .mission-hervorhebung {
+    font-size: 1.8rem;
+  }
+
+
+  /* Ablauf */
+
+  .ablauf-layout {
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+  }
+
+  .ablauf-bild img {
+    max-height: 580px;
+  }
+
+  .ablauf-punkt {
+    margin-bottom: 2rem;
+  }
+
+
+  /* Campus Runner in Zahlen */
+
+  .zahlen-bilder {
+    grid-template-columns: 1.4fr 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .zahlen-bilder figure:first-child {
+    grid-column: auto;
+  }
+
+  .zahlen-bilder img,
+  .zahlen-bilder figure:first-child img {
+    height: 300px;
+    aspect-ratio: auto;
+  }
+
+  .zahlenraster {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2rem;
+  }
+
+  .zahl {
+    font-size: 3.5rem;
+    font-size: clamp(2.5rem, 4vw, 4.5rem);
+  }
+
+
+  /* Community-Zitat */
+
+  #stimme {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+
+  #stimme blockquote p {
+    font-size: 2.8rem;
+  }
+
+
+  /* Allgemeine Karten */
+
+  .karten {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .eventliste {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+
+  /* Footer */
+
+  .footer-inhalt {
+    grid-template-columns: 1fr 1.2fr 1fr;
+    gap: 3rem;
+  }
+
+}
