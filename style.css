@@ -1428,6 +1428,22 @@ input:focus-visible {
   object-fit: contain;
 }
 
+.partner-raster a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+}
+
+.partner-raster a img {
+  transition: transform 0.2s;
+}
+
+.partner-raster a:hover img {
+  transform: scale(1.08);
+}
+
 
 /* Über uns: größere Bildschirme */
 
