@@ -1200,3 +1200,201 @@ input:focus-visible {
   }
 
 }
+
+
+/* ========================================
+   22 - Über uns (Vivi)
+   ======================================== */
+
+/* Einstieg */
+
+#ueber-uns-einstieg .zweispaltig {
+  align-items: end;
+}
+
+.einstieg-text {
+  font-size: 1.15rem;
+  max-width: 34rem;
+}
+
+.einstieg-bild img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 1rem;
+}
+
+.seitenkopf figcaption {
+  color: #cccccc;
+}
+
+
+/* Geschichte und Zeitleiste */
+
+.geschichte-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+}
+
+.geschichte-ausblick {
+  font-family: var(--schrift-ueberschrift);
+  font-size: 1.4rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.zeitleiste {
+  margin: 0;
+  padding: 0 0 0 1.5rem;
+  list-style: none;
+
+  border-left: 2px solid var(--farbe-schwarz);
+}
+
+.zeitleiste li {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.zeitleiste li::before {
+  content: "";
+
+  position: absolute;
+  top: 0.35rem;
+  left: calc(-1.5rem - 7px);
+
+  width: 12px;
+  height: 12px;
+
+  background-color: var(--farbe-weiss);
+  border: 2px solid var(--farbe-schwarz);
+  border-radius: 50%;
+}
+
+.zeitleiste li:last-child {
+  margin-bottom: 0;
+}
+
+.zeitpunkt {
+  display: block;
+
+  font-family: var(--schrift-ueberschrift);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.geschichte-bilder {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+
+  margin-top: 4rem;
+}
+
+.geschichte-bilder img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+
+/* Orga-Team */
+
+.team-einleitung {
+  font-size: 1.15rem;
+  max-width: 40rem;
+  margin-bottom: 2.5rem;
+}
+
+.team-raster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 2rem 1.5rem;
+}
+
+.teamkarte img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 0.75rem;
+
+  margin-bottom: 1rem;
+}
+
+.teamkarte h3 {
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.teamkarte blockquote p {
+  font-style: italic;
+  color: var(--farbe-grau);
+}
+
+.mitmachen {
+  margin-top: 3rem;
+  padding: 2rem;
+
+  background-color: var(--farbe-weiss);
+  border-radius: 0.75rem;
+  border-left: 6px solid var(--farbe-schwarz);
+}
+
+.mitmachen p:last-child {
+  margin-bottom: 0;
+}
+
+
+/* Partner */
+
+.partner-raster {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.5rem;
+
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.partner-raster li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+
+  padding: 1.5rem 1rem;
+
+  background-color: var(--farbe-weiss);
+  border: 1px solid var(--farbe-linie);
+  border-radius: 0.75rem;
+
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.partner-raster img {
+  width: 100%;
+  max-width: 160px;
+  height: 90px;
+  object-fit: contain;
+}
+
+
+/* Über uns: größere Bildschirme */
+
+@media (width > 700px) {
+
+  .geschichte-layout {
+    grid-template-columns: 1.4fr 1fr;
+    gap: 5rem;
+  }
+
+  .geschichte-bilder {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+}

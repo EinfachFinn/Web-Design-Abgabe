@@ -3,53 +3,454 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Über uns - Campus Runner</title>
+  <title>Über uns – Campus Runner</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- Header und Navigation -->
+
   <header class="kopfzeile">
-    <a class="logo" href="index.html">Campus Runner</a>
-    <nav class="hauptnavigation">
+
+    <a class="logo" href="index.html">
+      <img src="bilder/Campus_Runner_Logo_voll_schwarz.svg"
+           alt="Campus Runner – Startseite">
+    </a>
+
+    <nav class="hauptnavigation" aria-label="Hauptnavigation">
       <ul>
         <li><a href="index.html">Start</a></li>
         <li><a href="mitlaufen.html">Mitlaufen</a></li>
         <li><a href="events.html">Events</a></li>
-        <li><a href="ueber-uns.html" class="aktiv">Über uns</a></li>
+        <li><a href="ueber-uns.html" class="aktiv" aria-current="page">Über uns</a></li>
       </ul>
     </nav>
+
   </header>
 
   <main>
-    <h1>Über uns</h1>
+
+    <!-- Einstieg -->
+
+    <section id="ueber-uns-einstieg" class="seitenkopf">
+
+      <div class="container zweispaltig">
+
+        <div>
+
+          <h1>Über uns</h1>
+
+          <p class="einstieg-text">
+            Hinter Campus Runner stehen Studierende, die selbst einmal
+            neu waren. Hier erfährst du, wie aus einer Staffel voller
+            Fremder ein Lauftreff wurde, der sich jeden Donnerstag
+            trifft, und wer heute dafür sorgt.
+          </p>
+
+        </div>
+
+        <figure class="einstieg-bild">
+
+          <img
+            src="bilder/ueber-uns/gruppe.jpg"
+            alt="Gruppenfoto der Campus Runner in Hochschul-Shirts vor der Campelle.">
+
+          <!-- Name der Fotografin / des Fotografen ergänzen -->
+          <figcaption>Foto: [Name folgt]</figcaption>
+
+        </figure>
+
+      </div>
+
+    </section>
+
+
+    <!-- Unsere Geschichte -->
 
     <section id="geschichte">
-      <h2>Unsere Geschichte</h2>
+
+      <div class="container">
+
+        <h2>Unsere Geschichte</h2>
+
+        <div class="geschichte-layout">
+
+          <div class="inhaltstext">
+
+            <p>
+              Im September 2025 lief Vivi bei einer Hochschul-Staffel des
+              Flensburg liebt dich Marathons mit. Sie war neu in Flensburg
+              und kannte niemanden. Ihre Staffel bestand aus Fremden, und
+              ausgerechnet die Person, der sie den Staffelstab übergeben
+              sollte, kam nicht. Gemeinschaft fühlte sich anders an.
+            </p>
+
+            <p>
+              Im nächsten Jahr wollte sie eine eigene Staffel
+              zusammenstellen. Alle, die sie fragte, sagten: Dann müssen
+              wir vorher auch mal zusammen laufen. Sie suchte auf dem
+              Campus einen Ort für die Taschen, und die Campelle sagte
+              sofort zu. Am 30.04.2026 war der erste Lauf, mit drei Leuten.
+              Schon beim zweiten Treffen war Amelie dabei, und seitdem
+              organisieren die beiden Campus Runner gemeinsam. Seitdem
+              laufen die Campus Runner (fast) jede Woche zusammen.
+            </p>
+
+            <p>
+              Im Sommer 2026 wählte das Studierendenparlament Viviane und
+              Amelie ins AStA-Sportreferat. Seitdem gehört Campus Runner
+              zum AStA der Hochschule Flensburg. Kurz darauf kam die
+              nächste Herausforderung: Wegen einer personellen
+              Umstrukturierung sollte es in diesem Jahr keine
+              Hochschul-Staffeln beim Marathon geben. Viviane und Amelie
+              sprangen kurzfristig ein und organisierten die gesamte
+              Teilnahme. Die Kosten für die Staffeln trug trotzdem die
+              Hochschule Flensburg. Am Ende liefen 10 Staffeln mit über
+              60 Laufenden, also genau die Gemeinschaft, die Vivi ein Jahr
+              zuvor gefehlt hatte.
+            </p>
+
+            <p>
+              Nur wenige Tage später, am 18.09.2026, feierte Campus Runner
+              den ersten Run Rave in Flensburg mit rund 70 Laufenden. Beim
+              40. Flensburger Adventlauf im Dezember gewann Campus Runner
+              sogar einen Pokal als größte teilnehmende Gruppe.
+            </p>
+
+            <p class="geschichte-ausblick">
+              Und die Geschichte geht weiter: Campus Runner läuft weiterhin
+              jeden Donnerstag und will auch künftig gemeinsam bei
+              Wettbewerben an den Start gehen.
+            </p>
+
+          </div>
+
+          <ol class="zeitleiste">
+
+            <li>
+              <span class="zeitpunkt">September 2025</span>
+              Vivi läuft in einer Staffel mit Fremden. Die Idee entsteht.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">30.04.2026</span>
+              Erster Campus Run mit 3 Laufenden. Ab dem zweiten Treffen
+              ist Amelie dabei.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">Sommer 2026</span>
+              Das Studierendenparlament wählt Viviane und Amelie ins
+              AStA-Sportreferat.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">September 2026</span>
+              Viviane und Amelie retten die Hochschul-Staffeln:
+              10 Staffeln mit über 60 Laufenden beim Flensburg liebt dich
+              Marathon, die Kosten trägt die Hochschule.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">18.09.2026</span>
+              Erster Run Rave in Flensburg mit ca. 70 Laufenden.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">Dezember 2026</span>
+              Pokal als größte teilnehmende Gruppe beim 40. Flensburger
+              Adventlauf.
+            </li>
+
+            <li>
+              <span class="zeitpunkt">2027 und danach</span>
+              Weiter jeden Donnerstag laufen, als Gruppe bei Wettbewerben
+              starten und ab Mitte 2027 an eine neue Generation übergeben.
+            </li>
+
+          </ol>
+
+        </div>
+
+        <div class="geschichte-bilder">
+
+          <figure>
+            <img
+              src="bilder/ueber-uns/erster-lauf.jpg"
+              alt="Drei Laufende stehen nach dem ersten Campus Run vor der Campelle."
+              loading="lazy">
+            <figcaption>Der erste Lauf am 30.04.2026. Foto: Viviane Mehlhardt</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/ueber-uns/staffeln-2026.jpg"
+              alt="Gruppenfoto der Hochschul-Staffeln in weißen Hochschul-Shirts."
+              loading="lazy">
+            <figcaption>Die Hochschul-Staffeln 2026. Foto: Viviane Mehlhardt</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/ueber-uns/run-rave.jpg"
+              alt="Viele Laufende beim ersten Run Rave am Flensburger Hafen."
+              loading="lazy">
+            <!-- Name der Fotografin / des Fotografen ergänzen -->
+            <figcaption>Der erste Run Rave am 18.09.2026. Foto: [Name folgt]</figcaption>
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/ueber-uns/adventlauf.jpg"
+              alt="Die Campus Runner im Schnee beim 40. Flensburger Adventlauf."
+              loading="lazy">
+            <figcaption>Der 40. Flensburger Adventlauf. Foto: Tim Jacob Hauswirth</figcaption>
+          </figure>
+
+        </div>
+
+      </div>
+
     </section>
 
-    <section id="team">
-      <h2>Orga-Team</h2>
+
+    <!-- Orga-Team -->
+
+    <section id="team" class="hintergrund-hell">
+
+      <div class="container">
+
+        <h2>Orga-Team</h2>
+
+        <p class="team-einleitung">
+          Hinter jedem Donnerstagslauf steht ein kleines Team,
+          und es wächst weiter.
+        </p>
+
+        <!-- Porträts: Platzhalter später durch echte Fotos ersetzen -->
+
+        <div class="team-raster">
+
+          <article class="teamkarte">
+            <img
+              src="bilder/ueber-uns/team-platzhalter.svg"
+              alt="Platzhalter für das Foto von Viviane Mehlhardt.">
+            <h3>Viviane Mehlhardt</h3>
+            <p>
+              Hat Campus Runner gegründet. Sie wählt die Strecken aus
+              und gibt beim Laufen das Tempo vor.
+            </p>
+            <blockquote>
+              <p>
+                „Ich wollte eine Gemeinschaft erschaffen, in der es wieder
+                erlaubt ist, Anfänger zu sein, in der man Fragen stellen
+                kann und gemeinsam seine Fortschritte feiert.“
+              </p>
+            </blockquote>
+          </article>
+
+          <article class="teamkarte">
+            <img
+              src="bilder/ueber-uns/team-platzhalter.svg"
+              alt="Platzhalter für das Foto von Amelie Petersen.">
+            <h3>Amelie Petersen</h3>
+            <p>
+              Ist seit dem zweiten Lauf dabei. Sie kümmert sich um
+              Marketing und Einkauf, sorgt für gute Stimmung und hält mit
+              Fotos und Videos fest, was alle gemeinsam erleben.
+            </p>
+            <blockquote>
+              <p>
+                „Campus Runner zeigt mir, was wir gemeinsam auf die Beine
+                stellen können.“
+              </p>
+            </blockquote>
+          </article>
+
+          <article class="teamkarte">
+            <img
+              src="bilder/ueber-uns/team-platzhalter.svg"
+              alt="Platzhalter für das Foto von Erik Piet Jäger.">
+            <h3>Erik Piet Jäger</h3>
+            <p>
+              Leitet das Warm-up und bringt alle vor dem Start
+              in Bewegung.
+            </p>
+          </article>
+
+          <article class="teamkarte">
+            <img
+              src="bilder/ueber-uns/team-platzhalter.svg"
+              alt="Platzhalter für das Foto von Finn-Lukas Hoppe.">
+            <h3>Finn-Lukas Hoppe</h3>
+            <p>
+              Kümmert sich um alle, die neu mit dem Laufen anfangen,
+              und läuft an ihrer Seite.
+            </p>
+          </article>
+
+          <article class="teamkarte">
+            <img
+              src="bilder/ueber-uns/team-platzhalter.svg"
+              alt="Platzhalter für das Foto von Fabian Keller.">
+            <h3>Fabian Keller</h3>
+            <p>
+              Springt ein, wenn jemand aus dem Team einmal nicht kann.
+            </p>
+          </article>
+
+        </div>
+
+        <aside class="mitmachen">
+
+          <h3>Du möchtest mit anpacken?</h3>
+
+          <p>
+            Das Team freut sich über jede Person, die Lust hat,
+            mitzuhelfen: beim Warm-up, beim Begleiten neuer Laufender oder
+            bei der Organisation. Sprich das Team einfach donnerstags an
+            oder schreib eine E-Mail an asta.sport@stud.hs-flensburg.de.
+          </p>
+
+        </aside>
+
+      </div>
+
     </section>
 
-    <section id="helfende">
-      <h2>Helfende aus der Community</h2>
+
+    <!-- Wie es weitergeht -->
+
+    <section id="wie-es-weitergeht" class="hintergrund-dunkel">
+
+      <div class="container inhaltstext">
+
+        <h2>Wie es weitergeht</h2>
+
+        <p>
+          Campus Runner gehört inzwischen fest zum AStA der Hochschule
+          Flensburg. Ab Mitte 2027 übergeben wir den Lauftreff an eine
+          neue Generation von Studierenden. Du möchtest Campus Runner mit
+          derselben Leidenschaft weiterführen? Dann schreib uns eine
+          E-Mail an asta.sport@stud.hs-flensburg.de oder melde dich
+          auf Instagram.
+        </p>
+
+      </div>
+
     </section>
 
-    <section id="wie-es-weitergeht">
-      <h2>Wie es weitergeht</h2>
-    </section>
+
+    <!-- Partner und Unterstützer -->
 
     <section id="partner">
-      <h2>Partner und Unterstützer</h2>
+
+      <div class="container">
+
+        <h2>Partner und Unterstützer</h2>
+
+        <p>Mit diesen Partnern arbeiten wir zusammen. Danke für eure Unterstützung!</p>
+
+        <ul class="partner-raster">
+
+          <li>
+            <img src="bilder/partner/hochschule-flensburg.png"
+                 alt="Logo der Hochschule Flensburg" loading="lazy">
+            <span>Hochschule Flensburg</span>
+          </li>
+
+          <li>
+            <img src="bilder/partner/asta-hochschule-flensburg.png"
+                 alt="Logo des AStA der Hochschule Flensburg" loading="lazy">
+            <span>AStA der Hochschule Flensburg</span>
+          </li>
+
+          <li>
+            <img src="bilder/partner/campelle.png"
+                 alt="Logo der Campelle" loading="lazy">
+            <span>Campelle</span>
+          </li>
+
+          <li>
+            <img src="bilder/partner/alumni-verein.png"
+                 alt="Logo des Alumni- und Fördervereins der Hochschule Flensburg" loading="lazy">
+            <span>Alumni-Verein der Hochschule Flensburg</span>
+          </li>
+
+          <li>
+            <img src="bilder/partner/flensburger-brauerei.png"
+                 alt="Logo der Flensburger Brauerei" loading="lazy">
+            <span>Flensburger Brauerei</span>
+          </li>
+
+          <li>
+            <img src="bilder/partner/zippels-laeuferwelten.svg"
+                 alt="Logo von Zippel's Läuferwelten" loading="lazy">
+            <span>Zippel's Läuferwelten</span>
+          </li>
+
+        </ul>
+
+      </div>
+
     </section>
+
   </main>
 
+
+  <!-- Footer -->
+
   <footer class="fusszeile">
-    <p>Jeden Donnerstag, 16 Uhr, vor der Campelle</p>
-    <ul class="kanaele">
-      <li>E-Mail: asta.sport@stud.hs-flensburg.de</li>
-      <li><a href="#">Instagram</a></li>
-    </ul>
-    <p>Webdesign - Hochschule Flensburg</p>
+
+    <div class="footer-inhalt">
+
+      <div>
+
+        <a class="footer-logo" href="index.html">
+          <img
+            src="bilder/Campus_Runner_Logo_voll_schwarz.svg"
+            alt="Campus Runner – Startseite">
+        </a>
+
+        <p>Jeden Donnerstag, 16 Uhr, vor der Campelle</p>
+
+      </div>
+
+      <div>
+
+        <h2>Kontakt</h2>
+
+        <ul class="kanaele">
+          <li>E-Mail: asta.sport@stud.hs-flensburg.de</li>
+
+          <!-- Instagram-Link später ergänzen -->
+          <li><a href="#">Instagram</a></li>
+        </ul>
+
+      </div>
+
+      <div>
+
+        <h2>Unterstützt durch</h2>
+
+        <!-- Partnerlogos später ergänzen -->
+
+        <p>Hochschule Flensburg</p>
+
+      </div>
+
+    </div>
+
+    <div class="footer-unten">
+
+      <a href="impressum.html">Impressum</a>
+
+      <a href="datenschutz.html">Datenschutz</a>
+
+    </div>
+
   </footer>
+
 </body>
 </html>
