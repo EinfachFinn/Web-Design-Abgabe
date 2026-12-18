@@ -7,7 +7,7 @@
   - Vivi macht Inhalt + stellt Bilder zur Verfügung + Logos
   - Stylesheet: Merle
   - Paula: Events
-  - Vivi: Über uns ✅ erledigt (Zweig `vivi-ueber-uns`) + Impressum (offen)
+  - Vivi: Über uns ✅ erledigt (Zweig `vivi-ueber-uns`) + Impressum ✅ erledigt (`impressum.html`, vorerst mit den Angaben von Zwischen Ebbe und Flut, später ersetzen durch AStA oder Hochschule)
   - Merle: Startseite + Header + Footer
   - Finn: Mitlaufen
   - Final-Check: Finn
@@ -205,7 +205,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 #### Die Strecke
 
-> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. `[Foto oder Kartenbild der Runde]`
+> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. `[Foto oder Kartenbild der Runde: kommt noch von Vivi]`
 
 #### Für wen
 
@@ -219,7 +219,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 - Die Teilnahme ist kostenlos. Snacks und Getränke bezahlt der AStA der Hochschule Flensburg.
 - Studierende der Hochschule Flensburg sind über den AStA versichert. Alle anderen laufen auf eigene Gefahr.
-- Mitbringen: Laufschuhe und Kleidung fürs Wetter. `[ergänzen]`
+- Mitbringen: Laufkleidung, Laufschuhe und Offenheit. ✅
 - Wir sind Hobbyläufer ohne Trainerausbildung. Fragen zum Laufen beantworten wir trotzdem so gut wir können.
 
 #### Häufige Fragen
@@ -232,7 +232,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 >
 > **Lauft ihr auch 10 km oder am Wochenende?** Nein, wir bleiben bei unserem festen Termin am Donnerstag. Für längere Strecken gibt es in Flensburg andere tolle Run Clubs.
 >
-> **Was ist, wenn es regnet?** `[Antwort ergänzen]`
+> **Was ist, wenn es regnet?** Dann laufen wir trotzdem. Nimm bitte trockene Wechselkleidung mit. Du kannst dich in der Campelle umziehen, und in der Regel haben wir einen Föhn dabei. ✅
 
 ---
 
