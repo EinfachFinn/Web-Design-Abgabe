@@ -166,7 +166,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 #### Nächste Events
 
-> **Run Rave:** gemeinsam laufen mit Musik. `[Datum laut Instagram-Post]`
+> **Run Rave Silvester Special:** gemeinsam laufen mit Musik, am 31.12.2026 um 12 Uhr an der Hafenspitze Flensburg.
 >
 > **Stadtwerke Flensburg Lauf:** Am 14.03.2027 sind wir als Campus Runner dabei.
 >
@@ -205,7 +205,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 #### Die Strecke
 
-> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. Streckenplan: `bilder/mitlaufen/streckenplan.jpg` ✅ (blau gepunktet: Einstiegsrunde, 1×; schwarz gestrichelt: große Runde, 2–3×) `[Bildnachweis der Luftaufnahme: Quelle klären]`
+> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. Streckenplan: `bilder/mitlaufen/streckenplan.jpg` ✅ (blau gepunktet: Einstiegsrunde, 1×; schwarz gestrichelt: große Runde, 2–3×)
 
 #### Für wen
 
@@ -247,26 +247,26 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 | Datum | Event | Ort | Teilnahme |
 | --- | --- | --- | --- |
 | jeden Donnerstag, 16 Uhr | Campus Run | vor der Campelle | einfach vorbeikommen |
-| `[laut Instagram-Post]` | Run Rave Silvester Special | `[Ort]` | `[Anmeldung]` |
-| 14.03.2027 | Stadtwerke Flensburg Lauf | Flensburg | `[Anmeldung]` |
+| 31.12.2026, 12 Uhr | Run Rave Silvester Special | Hafenspitze Flensburg | kostenlos, Anmeldung nur zur Planung (Link folgt) |
+| 14.03.2027 | Stadtwerke Flensburg Lauf | Flensburg | weitere Infos folgen |
 | Ende August 2027, eine Woche vor dem Marathon | Get to know your Staffel | `[Details folgen]` | `[Details folgen]` |
-| 05.09.2027 | Flensburg liebt dich Marathon, Hochschul-Staffeln | Flensburg | `[Anmeldung]` |
+| 05.09.2027 | Flensburg liebt dich Marathon, Hochschul-Staffeln | Flensburg | für Hochschulangehörige, mehr Infos im Frühjahr 2027 |
 
 #### Run Rave
 
 > Laufen mit Musik: Beim ersten Run Rave in Flensburg waren an die 70 Laufende dabei. Mit seiner Erfahrung geholfen hat uns der Techno Running Club aus Kiel. Die Flensburger Brauerei und Zippel's Läuferwelten waren als Sponsoren dabei.
 >
-> Damit der Run Rave regelmäßig stattfinden kann und wirklich allen offensteht, auch mit Versicherung, organisiert ihn künftig Zwischen Ebbe und Flut. In Planung ist ein Run Rave Silvester Special. `[Datum und Anmeldung]`
+> Damit der Run Rave regelmäßig stattfinden kann und wirklich allen offensteht, auch mit Versicherung, organisiert ihn künftig Zwischen Ebbe und Flut. Das Run Rave Silvester Special startet am 31.12.2026 um 12 Uhr an der Hafenspitze Flensburg. Die Teilnahme ist kostenlos. Die Anmeldung dient nur der Planung, der Link folgt.
 
 #### Stadtwerke Flensburg Lauf
 
-> Am 14.03.2027 sind wir beim Stadtwerke Flensburg Lauf wieder als Campus Runner vertreten. Lauf mit uns! `[Strecken, Anmeldung und Treffpunkt]`
+> Am 14.03.2027 sind wir beim Stadtwerke Flensburg Lauf wieder als Campus Runner vertreten. Weitere Infos geben wir noch bekannt.
 
 #### Hochschul-Staffeln beim Flensburg liebt dich Marathon
 
 > 2026 haben wir 10 Hochschul-Staffeln mit über 60 Laufenden zusammengestellt. Die Hochschule Flensburg hat die Startgebühren für Hochschulangehörige übernommen und Laufshirts und Laufwesten gestellt. Eine Rückmeldung danach: Die Staffeln waren die beste soziale Integration überhaupt.
 >
-> 2027 geht es weiter: Der Flensburg liebt dich Marathon ist am 05.09.2027. Eine Woche vorher lernen sich die Staffeln beim Event „Get to know your Staffel“ kennen. Details folgen. `[Wie man sich für eine Staffel meldet]`
+> 2027 geht es weiter: Die Hochschul-Staffeln beim Flensburg liebt dich Marathon am 05.09.2027 sind für Hochschulangehörige fest eingeplant. Eine Woche vorher lernen sich die Staffeln beim Event „Get to know your Staffel“ kennen. Mehr Infos gibt es im Frühjahr 2027.
 
 #### 40. Flensburger Adventlauf
 
