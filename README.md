@@ -7,7 +7,7 @@
   - Vivi macht Inhalt + stellt Bilder zur Verfügung + Logos
   - Stylesheet: Merle
   - Paula: Events
-  - Vivi: Über uns ✅ erledigt (Zweig `vivi-ueber-uns`) + Impressum ✅ erledigt (`impressum.html`, vorerst mit den Angaben von Zwischen Ebbe und Flut, später ersetzen durch AStA oder Hochschule)
+  - Vivi: Über uns ✅ erledigt (Zweig `vivi-ueber-uns`) + Impressum ✅ erledigt (`impressum.html`, vorerst mit den Angaben von Zwischen Ebbe und Flut, später ersetzen durch AStA oder Hochschule) + Datenschutz ✅ erledigt (`datenschutz.html`, gleiche Angaben)
   - Merle: Startseite + Header + Footer
   - Finn: Mitlaufen
   - Final-Check: Finn

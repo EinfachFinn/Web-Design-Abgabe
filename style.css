@@ -1530,23 +1530,3 @@ input:focus-visible {
 
 }
 
-
-/* ========================================
-   23 - Impressum (Vivi)
-   ======================================== */
-
-#impressum h1 {
-  margin-bottom: 2.5rem;
-}
-
-#impressum h2 {
-  font-size: 1.3rem;
-
-  margin-top: 2rem;
-  margin-bottom: 0.5rem;
-}
-
-#impressum address {
-  font-style: normal;
-  margin-bottom: 1rem;
-}
