@@ -118,7 +118,7 @@ Zweck: Die Menschen und die Geschichte hinter Campus Runner zeigen.
 ## Geklärt
 
 - **Run Rave:** Datum und Silvester-Special stehen im Instagram-Post von Campus Runner, oder Vivi schickt eine Tabelle mit den Terminen.
-- **Staffeln 2027:** Der Flensburg liebt dich Marathon ist am 05.09.2027. Eine Woche vorher gibt es das Event „Get to know your Staffel“, Details folgen.
+- **Staffeln 2027:** Der Flensburg liebt dich Marathon ist am 05.09.2027.
 - **Fotos:** Ihr dürft alle vorhandenen Fotos nutzen, jeweils mit Namen der Fotografin oder des Fotografen.
 - **Helfende:** Ihre Namen dürfen auf der Seite stehen.
 - **Kontakt:** per E-Mail an `asta.sport@stud.hs-flensburg.de` oder über Instagram. Den Instagram-Namen sucht sich die Person heraus, die den Footer baut.
@@ -249,7 +249,6 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 | jeden Donnerstag, 16 Uhr | Campus Run | vor der Campelle | einfach vorbeikommen |
 | 31.12.2026, 12 Uhr | Run Rave Silvester Special | Hafenspitze Flensburg | kostenlos, Anmeldung nur zur Planung (Link folgt) |
 | 14.03.2027 | Stadtwerke Flensburg Lauf | Flensburg | weitere Infos folgen |
-| Ende August 2027, eine Woche vor dem Marathon | Get to know your Staffel | `[Details folgen]` | `[Details folgen]` |
 | 05.09.2027 | Flensburg liebt dich Marathon, Hochschul-Staffeln | Flensburg | für Hochschulangehörige, mehr Infos im Frühjahr 2027 |
 
 #### Run Rave
@@ -266,7 +265,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 > 2026 haben wir 10 Hochschul-Staffeln mit über 60 Laufenden zusammengestellt. Die Hochschule Flensburg hat die Startgebühren für Hochschulangehörige übernommen und Laufshirts und Laufwesten gestellt. Eine Rückmeldung danach: Die Staffeln waren die beste soziale Integration überhaupt.
 >
-> 2027 geht es weiter: Die Hochschul-Staffeln beim Flensburg liebt dich Marathon am 05.09.2027 sind für Hochschulangehörige fest eingeplant. Eine Woche vorher lernen sich die Staffeln beim Event „Get to know your Staffel“ kennen. Mehr Infos gibt es im Frühjahr 2027.
+> 2027 geht es weiter: Die Hochschul-Staffeln beim Flensburg liebt dich Marathon am 05.09.2027 sind für Hochschulangehörige fest eingeplant. Mehr Infos gibt es im Frühjahr 2027.
 
 #### 40. Flensburger Adventlauf
 
