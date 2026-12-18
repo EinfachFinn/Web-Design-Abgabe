@@ -176,39 +176,68 @@
 
         </div>
 
-        <div class="geschichte-bilder">
+        <!-- Bildkarussell: auf dem Handy wischen, am Laptop über Pfeile und Nummern -->
 
-          <figure>
-            <img
-              src="bilder/ueber-uns/erster-lauf.jpg"
-              alt="Drei Laufende stehen nach dem ersten Campus Run vor der Campelle."
-              loading="lazy">
-            <figcaption>Der erste Lauf am 30.04.2026. Foto: Viviane Mehlhardt</figcaption>
-          </figure>
+        <div class="bildkarussell">
 
-          <figure>
-            <img
-              src="bilder/ueber-uns/staffeln-2026.jpg"
-              alt="Gruppenfoto der Hochschul-Staffeln in weißen Hochschul-Shirts."
-              loading="lazy">
-            <figcaption>Die Hochschul-Staffeln 2026. Foto: Hochschule Flensburg</figcaption>
-          </figure>
+          <div class="bildkarussell-spur">
 
-          <figure>
-            <img
-              src="bilder/ueber-uns/run-rave.jpg"
-              alt="Gruppenfoto der Laufenden beim ersten Run Rave unter dem Zielbogen von Zippel's Läuferwelten."
-              loading="lazy">
-            <figcaption>Der erste Run Rave am 18.09.2026. Foto: Campus Runner</figcaption>
-          </figure>
+            <figure class="bildkarussell-bild" id="geschichte-bild-1">
+              <img
+                src="bilder/ueber-uns/erster-lauf.jpg"
+                alt="Drei Laufende stehen nach dem ersten Campus Run vor der Campelle."
+                loading="lazy">
+              <figcaption>Der erste Lauf am 30.04.2026. Foto: Viviane Mehlhardt</figcaption>
+              <a class="bildkarussell-pfeil bildkarussell-zurueck" href="#geschichte-bild-4"
+                 aria-label="Vorheriges Bild">&#8249;</a>
+              <a class="bildkarussell-pfeil bildkarussell-weiter" href="#geschichte-bild-2"
+                 aria-label="Nächstes Bild">&#8250;</a>
+            </figure>
 
-          <figure>
-            <img
-              src="bilder/ueber-uns/adventlauf.jpg"
-              alt="Die Campus Runner im Schnee beim 40. Flensburger Adventlauf."
-              loading="lazy">
-            <figcaption>Der 40. Flensburger Adventlauf. Foto: Tim Jacob Hauswirth</figcaption>
-          </figure>
+            <figure class="bildkarussell-bild" id="geschichte-bild-2">
+              <img
+                src="bilder/ueber-uns/staffeln-2026.jpg"
+                alt="Gruppenfoto der Hochschul-Staffeln in weißen Hochschul-Shirts."
+                loading="lazy">
+              <figcaption>Die Hochschul-Staffeln 2026. Foto: Hochschule Flensburg</figcaption>
+              <a class="bildkarussell-pfeil bildkarussell-zurueck" href="#geschichte-bild-1"
+                 aria-label="Vorheriges Bild">&#8249;</a>
+              <a class="bildkarussell-pfeil bildkarussell-weiter" href="#geschichte-bild-3"
+                 aria-label="Nächstes Bild">&#8250;</a>
+            </figure>
+
+            <figure class="bildkarussell-bild" id="geschichte-bild-3">
+              <img
+                src="bilder/ueber-uns/run-rave.jpg"
+                alt="Gruppenfoto der Laufenden beim ersten Run Rave unter dem Zielbogen von Zippel's Läuferwelten."
+                loading="lazy">
+              <figcaption>Der erste Run Rave am 18.09.2026. Foto: Campus Runner</figcaption>
+              <a class="bildkarussell-pfeil bildkarussell-zurueck" href="#geschichte-bild-2"
+                 aria-label="Vorheriges Bild">&#8249;</a>
+              <a class="bildkarussell-pfeil bildkarussell-weiter" href="#geschichte-bild-4"
+                 aria-label="Nächstes Bild">&#8250;</a>
+            </figure>
+
+            <figure class="bildkarussell-bild" id="geschichte-bild-4">
+              <img
+                src="bilder/ueber-uns/adventlauf.jpg"
+                alt="Die Campus Runner im Schnee beim 40. Flensburger Adventlauf."
+                loading="lazy">
+              <figcaption>Der 40. Flensburger Adventlauf. Foto: Tim Jacob Hauswirth</figcaption>
+              <a class="bildkarussell-pfeil bildkarussell-zurueck" href="#geschichte-bild-3"
+                 aria-label="Vorheriges Bild">&#8249;</a>
+              <a class="bildkarussell-pfeil bildkarussell-weiter" href="#geschichte-bild-1"
+                 aria-label="Nächstes Bild">&#8250;</a>
+            </figure>
+
+          </div>
+
+          <nav class="bildkarussell-nummern" aria-label="Bilder zur Geschichte">
+            <a href="#geschichte-bild-1" aria-label="Bild 1: Der erste Lauf am 30.04.2026">1</a>
+            <a href="#geschichte-bild-2" aria-label="Bild 2: Die Hochschul-Staffeln 2026">2</a>
+            <a href="#geschichte-bild-3" aria-label="Bild 3: Der erste Run Rave am 18.09.2026">3</a>
+            <a href="#geschichte-bild-4" aria-label="Bild 4: Der 40. Flensburger Adventlauf">4</a>
+          </nav>
 
         </div>
 

@@ -1291,19 +1291,88 @@ input:focus-visible {
   font-size: 1.1rem;
 }
 
-.geschichte-bilder {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
+/* Bildkarussell: Handy wischen, Desktop Pfeile und Nummern */
 
+.bildkarussell {
   margin-top: 4rem;
 }
 
-.geschichte-bilder img {
+.bildkarussell-spur {
+  display: flex;
+  gap: 1rem;
+
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+
+  padding-bottom: 1rem;
+}
+
+.bildkarussell-bild {
+  position: relative;
+
+  flex: 0 0 85%;
+  scroll-snap-align: center;
+}
+
+.bildkarussell-bild img {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: 0.75rem;
+}
+
+/* Hochformat-Bilder: wichtigen Bildteil zeigen */
+
+#geschichte-bild-3 img {
+  object-position: center 60%;
+}
+
+#geschichte-bild-4 img {
+  object-position: center 70%;
+}
+
+/* Pfeile nur auf dem Desktop */
+
+.bildkarussell-pfeil {
+  display: none;
+}
+
+.bildkarussell-nummern {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+
+  margin-top: 1rem;
+}
+
+.bildkarussell-nummern a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 2.5rem;
+  height: 2.5rem;
+
+  border: 2px solid var(--farbe-schwarz);
+  border-radius: 50%;
+
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.bildkarussell-nummern a:hover {
+  background-color: var(--farbe-schwarz);
+  color: var(--farbe-weiss);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+
+  .bildkarussell-spur {
+    scroll-behavior: smooth;
+  }
+
 }
 
 
@@ -1399,8 +1468,60 @@ input:focus-visible {
     gap: 5rem;
   }
 
-  .geschichte-bilder {
-    grid-template-columns: repeat(4, 1fr);
+  /* Bildkarussell: ein Bild in der Mitte, Pfeile zum Klicken */
+
+  .bildkarussell {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .bildkarussell-spur {
+    gap: 0;
+    scrollbar-width: none;
+  }
+
+  .bildkarussell-bild {
+    flex-basis: 100%;
+  }
+
+  .bildkarussell-bild img {
+    aspect-ratio: 3 / 2;
+  }
+
+  .bildkarussell-pfeil {
+    position: absolute;
+    top: calc(50% - 2.5rem);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 3rem;
+    height: 3rem;
+
+    background-color: var(--farbe-weiss);
+    color: var(--farbe-schwarz);
+    border-radius: 50%;
+
+    font-size: 2rem;
+    line-height: 1;
+    text-decoration: none;
+
+    transition: background-color 0.2s, color 0.2s;
+  }
+
+  .bildkarussell-pfeil:hover {
+    background-color: var(--farbe-schwarz);
+    color: var(--farbe-weiss);
+  }
+
+  .bildkarussell-zurueck {
+    left: 1rem;
+  }
+
+  .bildkarussell-weiter {
+    right: 1rem;
   }
 
   /* Orga-Team oben je halbe Breite, die anderen darunter je ein Drittel */
