@@ -7,7 +7,7 @@
   - Vivi macht Inhalt + stellt Bilder zur Verfügung + Logos
   - Stylesheet: Merle
   - Paula: Events
-  - Vivi: Über uns + Impressum
+  - Vivi: Über uns ✅ erledigt (Zweig `vivi-ueber-uns`) + Impressum (offen)
   - Merle: Startseite + Header + Footer
   - Finn: Mitlaufen
   - Final-Check: Finn
@@ -39,7 +39,7 @@ flowchart TD
     Start["Startseite (index.html)<br/>Mission und Claim, Donnerstag 16 Uhr, Campelle<br/>So funktioniert's in drei Schritten<br/>Zahlen, nächste Events, Zitat"]
     Mitlaufen["Mitlaufen (mitlaufen.html)<br/>Wann und wo, Ablauf<br/>Strecke mit Foto vom Treffpunkt<br/>Für wen, gut zu wissen<br/>Häufige Fragen"]
     Events["Events (events.html)<br/>Tabelle der nächsten Termine<br/>Run Rave<br/>Staffeln beim Marathon<br/>Adventlauf"]
-    UeberUns["Über uns (ueber-uns.html)<br/>Geschichte seit 2025<br/>Orga-Team und Helfende<br/>Wie es ab 2027 weitergeht<br/>Partner und Unterstützer"]
+    UeberUns["Über uns (ueber-uns.html) ✅<br/>Geschichte seit 2025 mit Zeitleiste und Bildkarussell<br/>Orga-Team<br/>Wie es ab 2027 weitergeht<br/>Partner mit Logos"]
     Footer["Auf jeder Seite unten: Footer mit Treffpunkt, E-Mail, Instagram, Unterstützern"]
 
     Header --- Start
@@ -96,16 +96,22 @@ Zweck: Zeigen, was neben dem Donnerstags-Run passiert, und zum Mitmachen einlade
 - Jedes Event als eigener Block mit Foto, kurzem Text, Zahlen und dem Link oder Weg zur Anmeldung.
 - **HTML:** `table` mit `thead` und `th`, ein `article` pro Event, Bilder in `figure`.
 
-### Über uns (`ueber-uns.html`)
+### Über uns (`ueber-uns.html`) ✅ erledigt
 
 Zweck: Die Menschen und die Geschichte hinter Campus Runner zeigen.
 
-- **Unsere Geschichte:** von der anonymen Hochschul-Staffel 2025 über die Zusage der Campelle bis zum ersten Lauf am 30.04.2026 mit 3 Personen. Danach Wahl ins AStA-Sportreferat, Run Rave, Staffeln, Adventlauf.
-- **Orga-Team:** Viviane Mehlhardt (Strecken, Pacing) und Amelie Petersen (Marketing, Einkauf, Fotos und Videos), je mit Foto und eigenem Satz aus dem Interview.
-- **Helfende aus der Community:** Erik Jäger (Warm-up), Finn-Lukas Hoppe (Anfänger), Fabian Keller (Vertretung).
-- **Wie es weitergeht:** Ab Mitte 2027 übernimmt eine neue Generation im AStA-Sportreferat. Ein Aufruf an Studierende, die mitmachen wollen.
-- **Partner und Unterstützer:** HS Flensburg, AStA (Sport- und Kulturreferat), Campelle, Alumni-Verein, Flensburger Brauerei und Zippel's Läuferwelten.
-- **HTML:** `article` pro Person, `ol` oder eigene Zeitleiste für die Geschichte, `ul` für die Partner.
+**Stand:** fertig gebaut auf dem Zweig `vivi-ueber-uns` (baut auf Merles Zweig `merle-design` auf). Nur die fünf Porträts sind noch Platzhalter.
+
+- [x] **Einstieg:** Gruppenfoto im Hintergrund, aufgebaut wie der Einstieg der Startseite (`hero-bilder`, `hero-inhalt`)
+- [x] **Unsere Geschichte:** Text in der dritten Person, Zeitleiste als `ol` mit 7 Stationen, volle Namen bei der ersten Nennung (Viviane Mehlhardt, kurz Vivi; Lana Amelie Petersen, kurz Amelie)
+- [x] **Bildkarussell:** vier Fotos (erster Lauf, Staffeln 2026, Run Rave, Adventlauf) mit Bildnachweis; auf dem Handy zum Wischen, am Desktop mit Pfeilen, ohne JavaScript (`scroll-snap`)
+- [x] **Orga-Team:** Vivi und Amelie oben je halbe Breite, Erik Piet Jäger, Finn-Lukas Hoppe und Fabian Keller darunter je ein Drittel; Kasten „Du möchtest mit anpacken?“
+- [ ] **Porträts:** fünf Fotos fehlen noch, bis dahin Platzhalter (`bilder/ueber-uns/team-platzhalter.svg`)
+- [x] **Wie es weitergeht:** Aufruf an die nächste Generation
+- [x] **Partner und Unterstützer:** sieben Logos, jeweils verlinkt, Name nur als Alternativtext: AStA, Campelle, Hochschule Flensburg, Zwischen Ebbe und Flut, Flensburger Brauerei, Zippel's Läuferwelten, Alumni-Verein
+- [x] **Schrift:** Cargan (Lizenz der Hochschule) als Webfont im Ordner `schriften/`, eingebunden in `style.css`
+- [x] **CSS:** eigener Block „22 – Über uns“ am Ende von `style.css`
+- **HTML:** `section` je Abschnitt, `ol` für die Zeitleiste, `article` pro Person, `figure` mit `figcaption` für Fotos, `ul` für die Partner.
 
 ---
 
@@ -116,6 +122,9 @@ Zweck: Die Menschen und die Geschichte hinter Campus Runner zeigen.
 - **Fotos:** Ihr dürft alle vorhandenen Fotos nutzen, jeweils mit Namen der Fotografin oder des Fotografen.
 - **Helfende:** Ihre Namen dürfen auf der Seite stehen.
 - **Kontakt:** per E-Mail an `asta.sport@stud.hs-flensburg.de` oder über Instagram. Den Instagram-Namen sucht sich die Person heraus, die den Footer baut.
+- **Bildnachweise:** Wo keine Fotografin und kein Fotograf bekannt ist, steht „Foto: Campus Runner“.
+- **Schrift:** Cargan ist die Hausschrift der Hochschule. Die Dateien kommen mit Lizenz von der Hochschule und liegen in `schriften/`.
+- **Partner:** Techno Running Club Kiel und Sportzentrum der EUF stehen nicht als Partner auf der Seite. Zwischen Ebbe und Flut ist als Sponsor dazugekommen.
 
 ---
 
@@ -265,56 +274,65 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 ---
 
-### Über uns
+### Über uns ✅ Endfassung, eingebaut
+
+Der Text steht so in `ueber-uns.html`. Änderungen bitte direkt dort machen.
+
+#### Einstieg
+
+> Hinter Campus Runner stehen Studierende, die selbst einmal neu waren. Hier erfährst du, wie aus einer Staffel voller Fremder ein Lauftreff wurde, der sich jeden Donnerstag trifft, und wer heute dafür sorgt.
 
 #### Unsere Geschichte
 
-> Im September 2025 lief Vivi bei einer Hochschul-Staffel des Flensburg liebt dich Marathons mit. Sie war neu in Flensburg und kannte niemanden. Ihre Staffel bestand aus Fremden, und ausgerechnet die Person, der sie den Staffelstab übergeben sollte, kam nicht. Gemeinschaft fühlte sich anders an.
+> Im September 2025 lief Viviane Mehlhardt, kurz Vivi, bei einer Hochschul-Staffel des Flensburg liebt dich Marathons mit. Sie war neu in Flensburg und kannte niemanden. Ihre Staffel bestand aus Fremden, und ausgerechnet die Person, der sie den Staffelstab übergeben sollte, kam nicht. Gemeinschaft fühlte sich anders an.
 >
-> Im nächsten Jahr wollte sie eine eigene Staffel zusammenstellen. Alle, die sie fragte, sagten: Dann müssen wir vorher auch mal zusammen laufen. Sie suchte auf dem Campus einen Ort für die Taschen, und die Campelle sagte sofort zu. Am 30.04.2026 war der erste Lauf, mit drei Leuten. Seitdem laufen wir (fast) jede Woche zusammen.
+> Im nächsten Jahr wollte sie eine eigene Staffel zusammenstellen. Alle, die sie fragte, sagten: Dann müssen wir vorher auch mal zusammen laufen. Sie suchte auf dem Campus einen Ort für die Taschen, und die Campelle sagte sofort zu. Am 30.04.2026 war der erste Lauf, mit drei Leuten. Schon beim zweiten Treffen war Lana Amelie Petersen, kurz Amelie, dabei, und seitdem organisieren die beiden Campus Runner gemeinsam. Seitdem laufen die Campus Runner (fast) jede Woche zusammen.
+>
+> Im Sommer 2026 wählte das Studierendenparlament Viviane und Amelie ins AStA-Sportreferat. Seitdem gehört Campus Runner zum AStA der Hochschule Flensburg. Kurz darauf kam die nächste Herausforderung: Wegen einer personellen Umstrukturierung sollte es in diesem Jahr keine Hochschul-Staffeln beim Marathon geben. Viviane und Amelie sprangen kurzfristig ein und organisierten die gesamte Teilnahme. Die Kosten für die Staffeln trug trotzdem die Hochschule Flensburg. Am Ende liefen 10 Staffeln mit über 60 Laufenden, also genau die Gemeinschaft, die Vivi ein Jahr zuvor gefehlt hatte.
+>
+> Nur wenige Tage später, am 18.09.2026, feierte Campus Runner den ersten Run Rave in Flensburg mit rund 70 Laufenden. Beim 40. Flensburger Adventlauf im Dezember gewann Campus Runner sogar einen Pokal als größte teilnehmende Gruppe.
+>
+> Und die Geschichte geht weiter: Campus Runner läuft weiterhin jeden Donnerstag und will auch künftig gemeinsam bei Wettbewerben an den Start gehen.
 
-Zeitleiste (nummerierte Liste):
+Zeitleiste:
 
-1. **September 2025:** Vivi läuft in einer Staffel mit Fremden. Die Idee entsteht.
-2. **30.04.2026:** erster Campus Run mit 3 Laufenden
-3. **Sommer 2026:** Das Studierendenparlament wählt uns ins AStA-Sportreferat.
-4. **`[Datum]`:** erster Run Rave in Flensburg mit ca. 70 Laufenden
-5. **September 2026:** 10 Hochschul-Staffeln beim Flensburg liebt dich Marathon
-6. **Herbst 2026:** Campus Runner geht in den AStA über.
-7. **Advent 2026:** 55 Laufende beim 40. Flensburger Adventlauf
-8. **ab Mitte 2027:** Übergabe an eine neue Generation von Studierenden
+1. **September 2025:** Viviane Mehlhardt, kurz Vivi, läuft in einer Staffel mit Fremden. Die Idee entsteht.
+2. **30.04.2026:** Erster Campus Run mit 3 Laufenden. Ab dem zweiten Treffen ist Lana Amelie Petersen, kurz Amelie, dabei.
+3. **Sommer 2026:** Das Studierendenparlament wählt Viviane und Amelie ins AStA-Sportreferat.
+4. **September 2026:** Viviane und Amelie retten die Hochschul-Staffeln: 10 Staffeln mit über 60 Laufenden beim Flensburg liebt dich Marathon, die Kosten trägt die Hochschule.
+5. **18.09.2026:** Erster Run Rave in Flensburg mit ca. 70 Laufenden.
+6. **Dezember 2026:** Pokal als größte teilnehmende Gruppe beim 40. Flensburger Adventlauf.
+7. **2027 und danach:** Weiter jeden Donnerstag laufen, als Gruppe bei Wettbewerben starten und ab Mitte 2027 an eine neue Generation übergeben.
 
 #### Orga-Team
 
-> **Viviane Mehlhardt** wählt die Strecken aus und gibt beim Laufen das Tempo vor.
->
-> „Ich wollte eine Gemeinschaft erschaffen, in der es wieder erlaubt ist, Anfänger zu sein, in der man Fragen stellen kann und gemeinsam seine Fortschritte feiert.“
->
-> **Amelie Petersen** macht das Marketing, kauft ein, sorgt für gute Stimmung und für die Fotos und Videos.
->
-> „Campus Runner zeigt mir, was wir gemeinsam auf die Beine stellen können.“
+> Hinter jedem Donnerstagslauf steht ein kleines Team, und es wächst weiter.
 
-#### Helfende aus der Community
+- **Viviane Mehlhardt** hat Campus Runner gegründet. Sie wählt die Strecken aus und gibt beim Laufen das Tempo vor. „Ich wollte eine Gemeinschaft erschaffen, in der es wieder erlaubt ist, Anfänger zu sein, in der man Fragen stellen kann und gemeinsam seine Fortschritte feiert.“
+- **Lana Amelie Petersen** ist seit dem zweiten Lauf dabei. Sie kümmert sich um Marketing und Einkauf, sorgt für gute Stimmung und hält mit Fotos und Videos fest, was alle gemeinsam erleben. „Campus Runner zeigt mir, was wir gemeinsam auf die Beine stellen können.“
+- **Erik Piet Jäger** leitet das Warm-up und bringt alle vor dem Start in Bewegung.
+- **Finn-Lukas Hoppe** kümmert sich um alle, die neu mit dem Laufen anfangen, und läuft an ihrer Seite.
+- **Fabian Keller** springt ein, wenn jemand aus dem Team einmal nicht kann.
 
-> Viele laufen fast jede Woche mit und übernehmen Aufgaben:
-
-- **Erik Jäger** leitet das Warm-up.
-- **Finn-Lukas Hoppe** kümmert sich um alle, die neu mit dem Laufen anfangen.
-- **Fabian Keller** vertritt das Orga-Team.
+> **Du möchtest mit anpacken?** Das Team freut sich über jede Person, die Lust hat, mitzuhelfen: beim Warm-up, beim Begleiten neuer Laufender oder bei der Organisation. Sprich das Team einfach donnerstags an oder schreib eine E-Mail an `asta.sport@stud.hs-flensburg.de`.
 
 #### Wie es weitergeht
 
-> Campus Runner gehört inzwischen zum AStA der Hochschule Flensburg. Ab Mitte 2027 übergeben wir den Lauftreff an eine neue Generation von Studierenden. Du möchtest Campus Runner mit derselben Leidenschaft weiterführen? Dann schreib uns eine E-Mail an `asta.sport@stud.hs-flensburg.de` oder auf Instagram.
+> Campus Runner gehört inzwischen fest zum AStA der Hochschule Flensburg. Ab Mitte 2027 übergeben wir den Lauftreff an eine neue Generation von Studierenden. Du möchtest Campus Runner mit derselben Leidenschaft weiterführen? Dann schreib uns eine E-Mail an `asta.sport@stud.hs-flensburg.de` oder melde dich auf Instagram.
 
 #### Partner und Unterstützer
 
-> Wir bekommen von vielen Seiten Unterstützung und sind dafür sehr dankbar:
+> Mit diesen Partnern arbeiten wir zusammen. Danke für eure Unterstützung!
 
-- **Hochschule Flensburg:** Startgebühren, Laufshirts, Laufwesten und Werbung für unsere Events
-- **AStA der Hochschule Flensburg:** Snacks und Getränke über das Sportreferat, Unterstützung vom Kulturreferat
-- **Campelle:** Räume und Platz für eure Taschen
-- **Alumni-Verein der Hochschule Flensburg**
-- **Flensburger Brauerei und Zippel's Läuferwelten:** Sponsoren beim Run Rave
+Nur Logos mit Link, der Name steht im Alternativtext:
+
+1. AStA der Hochschule Flensburg: https://www.asta-fl.de/
+2. Campelle: https://www.esg-flensburg.de/campelle
+3. Hochschule Flensburg: https://hs-flensburg.de/
+4. Zwischen Ebbe und Flut: https://zwischenebbeundflut.com
+5. Flensburger Brauerei: https://www.flens.de/
+6. Zippel's Läuferwelten: https://www.zippels.de
+7. Alumni-Verein der Hochschule Flensburg: https://hs-flensburg.de/hochschule/organisation/alumniverein
 
 ---
 
@@ -384,10 +402,10 @@ Texte, Zahlen, Termine und Fotos kommen von Vivi, weil sie Campus Runner organis
 
 Ziel: am Dienstag, 29.12., fertig. Design follows Content: Erst stehen die Texte, dann kommt das Design.
 
-- **bis Mi 16.12.:** Texte fertig, auf Basis der Rohfassung unten. Fotos ausgewählt.
-- **bis Fr 18.12.:** jede Seite in HTML mit echtem Text und Bildern, noch ohne Gestaltung.
+- **bis Mi 16.12.:** Texte fertig, auf Basis der Rohfassung unten. Fotos ausgewählt. (Über uns ✅)
+- **bis Fr 18.12.:** jede Seite in HTML mit echtem Text und Bildern, noch ohne Gestaltung. (Über uns ✅)
 - **bis Sa 19.12.:** gemeinsames Design steht: Farben, Schrift, Header, Footer und die allgemeinen Regeln in `style.css`.
-- **bis Mi 23.12.:** jede Seite gestaltet.
+- **bis Mi 23.12.:** jede Seite gestaltet. (Über uns ✅, nur Porträts fehlen)
 - **Mo 28.12.:** gegenseitig prüfen: einheitliches Aussehen, Links, schmale und breite Fenster, Kontrast.
 - **Di 29.12.:** letzte Fehler beheben, ZIP bauen, entpacken, testen, hochladen. Folien fertig.
 - **bis Sa 02.01.:** Puffer, falls etwas schiefgeht. Die offizielle Abgabe ist am So 03.01., die Präsentation ab 04.01.
