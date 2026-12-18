@@ -205,7 +205,7 @@ Die Texte kommen aus dem Interview und sind ein erster Wurf zum Weiterschreiben.
 
 #### Die Strecke
 
-> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. `[Foto oder Kartenbild der Runde: kommt noch von Vivi]`
+> Wir laufen eine Runde um den Campus, etwa 2 km lang. Nach jeder Runde kommst du wieder an der Campelle vorbei und kannst aussteigen. Streckenplan: `bilder/mitlaufen/streckenplan.jpg` ✅ (blau gepunktet: Einstiegsrunde, 1×; schwarz gestrichelt: große Runde, 2–3×) `[Bildnachweis der Luftaufnahme: Quelle klären]`
 
 #### Für wen
 
