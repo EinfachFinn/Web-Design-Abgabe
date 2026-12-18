@@ -104,7 +104,7 @@ Zweck: Die Menschen und die Geschichte hinter Campus Runner zeigen.
 - **Orga-Team:** Viviane Mehlhardt (Strecken, Pacing) und Amelie Petersen (Marketing, Einkauf, Fotos und Videos), je mit Foto und eigenem Satz aus dem Interview.
 - **Helfende aus der Community:** Erik Jäger (Warm-up), Finn-Lukas Hoppe (Anfänger), Fabian Keller (Vertretung).
 - **Wie es weitergeht:** Ab Mitte 2027 übernimmt eine neue Generation im AStA-Sportreferat. Ein Aufruf an Studierende, die mitmachen wollen.
-- **Partner und Unterstützer:** HS Flensburg, AStA (Sport- und Kulturreferat), Campelle, Alumni-Verein, Techno Running Club Kiel, Flensburger Brauerei, Zippel's Läuferwelten, Sportzentrum der Europa-Universität.
+- **Partner und Unterstützer:** HS Flensburg, AStA (Sport- und Kulturreferat), Campelle, Alumni-Verein, Flensburger Brauerei und Zippel's Läuferwelten.
 - **HTML:** `article` pro Person, `ol` oder eigene Zeitleiste für die Geschichte, `ul` für die Partner.
 
 ---
@@ -314,9 +314,7 @@ Zeitleiste (nummerierte Liste):
 - **AStA der Hochschule Flensburg:** Snacks und Getränke über das Sportreferat, Unterstützung vom Kulturreferat
 - **Campelle:** Räume und Platz für eure Taschen
 - **Alumni-Verein der Hochschule Flensburg**
-- **Techno Running Club Kiel:** Erfahrung beim Run Rave
 - **Flensburger Brauerei und Zippel's Läuferwelten:** Sponsoren beim Run Rave
-- **Sportzentrum der Europa-Universität Flensburg**
 
 ---
 
@@ -333,6 +331,7 @@ events.html
 ueber-uns.html
 style.css
 bilder/
+schriften/
 namen.txt
 beitraege.txt
 ```
