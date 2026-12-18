@@ -1310,8 +1310,8 @@ input:focus-visible {
 
 .team-raster {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-  gap: 2rem 1.5rem;
+  grid-template-columns: 1fr;
+  gap: 2.5rem 1.5rem;
 }
 
 .teamkarte img {
@@ -1326,6 +1326,10 @@ input:focus-visible {
 .teamkarte h3 {
   font-size: 1.3rem;
   margin-bottom: 0.5rem;
+}
+
+.teamkarte-orga h3 {
+  font-size: 1.6rem;
 }
 
 .teamkarte blockquote p {
@@ -1361,19 +1365,14 @@ input:focus-visible {
 
 .partner-raster li {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
+  justify-content: center;
 
   padding: 1.5rem 1rem;
 
   background-color: var(--farbe-weiss);
   border: 1px solid var(--farbe-linie);
   border-radius: 0.75rem;
-
-  text-align: center;
-  font-size: 0.9rem;
 }
 
 .partner-raster img {
@@ -1395,6 +1394,24 @@ input:focus-visible {
 
   .geschichte-bilder {
     grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* Orga-Team oben je halbe Breite, die anderen darunter je ein Drittel */
+
+  .team-raster {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .teamkarte {
+    grid-column: span 2;
+  }
+
+  .teamkarte-orga {
+    grid-column: span 3;
+  }
+
+  .teamkarte-orga img {
+    aspect-ratio: 4 / 3;
   }
 
 }
