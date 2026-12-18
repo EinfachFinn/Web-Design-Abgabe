@@ -1206,25 +1206,32 @@ input:focus-visible {
    22 - Über uns (Vivi)
    ======================================== */
 
-/* Einstieg */
+/* Einstieg: ein Foto als Hintergrund, Aufbau wie auf der Startseite */
 
-#ueber-uns-einstieg .zweispaltig {
-  align-items: end;
+.hero-hintergrund {
+  position: absolute;
+
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
 }
 
-.einstieg-text {
-  font-size: 1.15rem;
-  max-width: 34rem;
-}
-
-.einstieg-bild img {
+.hero-hintergrund img {
   width: 100%;
-  aspect-ratio: 3 / 2;
+  height: 100%;
+
   object-fit: cover;
-  border-radius: 1rem;
+  object-position: center 30%;
 }
 
-.seitenkopf figcaption {
+.hero-hintergrund figcaption {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1rem;
+  z-index: 2;
+
+  margin: 0;
   color: #cccccc;
 }
 
