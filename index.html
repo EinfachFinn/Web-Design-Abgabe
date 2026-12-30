@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="de">
 <head>
@@ -6,52 +7,375 @@
   <title>Campus Runner</title>
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+
+  <!-- Header und Navigation -->
+
   <header class="kopfzeile">
-    <a class="logo" href="index.html">Campus Runner</a>
-    <nav class="hauptnavigation">
+
+    <a class="logo" href="index.html">
+      <img src="bilder/Campus_Runner_Logo_voll_schwarz.svg"
+           alt="Campus Runner – Startseite">
+    </a>
+
+    <nav class="hauptnavigation" aria-label="Hauptnavigation">
       <ul>
-        <li><a href="index.html" class="aktiv">Start</a></li>
+        <li><a href="index.html" class="aktiv" aria-current="page">Start</a></li>
         <li><a href="mitlaufen.html">Mitlaufen</a></li>
         <li><a href="events.html">Events</a></li>
         <li><a href="ueber-uns.html">Über uns</a></li>
       </ul>
     </nav>
+
   </header>
 
   <main>
+
+    <!-- Einstieg -->
+
     <section id="einstieg">
-      <h1>Campus Runner</h1>
+
+      <div class="hero-bilder">
+
+        <input type="checkbox" id="bildwechsel-pause">
+
+        <div class="karussell">
+
+          <img
+            src="bilder/DSC00434.JPEG"
+            alt="Campus Runner beim gemeinsamen Lauf. Foto: Mirco Höfer.">
+
+          <img
+            src="bilder/FLDD17526-original.jpeg"
+            alt="Campus Runner beim Flensburg liebt dich Marathon.">
+
+          <img
+            src="bilder/2026_12_13_TJH_Adventslauf_9.JPG"
+            alt="Campus Runner beim Adventlauf. Foto: Tim Jacob Hauswirth.">
+
+          <img
+            src="bilder/DSC00438.JPEG"
+            alt="Einblick in den gemeinsamen Lauftreff. Foto: Mirco Höfer.">
+
+        </div>
+
+        <div class="hero-inhalt">
+
+          <p class="hero-name">Campus Runner</p>
+
+          <h1>Jeder war mal Anfänger.</h1>
+
+          <p class="hero-beschreibung">
+            Jeden Donnerstag um 16 Uhr laufen wir gemeinsam
+            vor der Campelle los. Kostenlos, ohne Anmeldung,
+            für alle.
+          </p>
+
+          <a class="button button-hell" href="mitlaufen.html">
+            Beim nächsten Lauf dabei sein
+          </a>
+
+        </div>
+
+        <label class="pause-button" for="bildwechsel-pause">
+          <span class="pause-symbol" aria-hidden="true"></span>
+          <span class="pause-text">Bildwechsel pausieren</span>
+        </label>
+
+      </div>
+
     </section>
+
+
+    <!-- Unsere Mission -->
 
     <section id="mission">
-      <h2>Unsere Mission</h2>
+
+      <div class="container mission-layout">
+
+        <div class="mission-text">
+
+          <h2>Unsere Mission</h2>
+
+          <p>
+            Wir möchten Menschen wieder miteinander verbinden.
+            Beim Laufen und danach bei Snacks in der Campelle
+            lernen wir voneinander und fühlen uns lebendig.
+          </p>
+
+          <p>
+            Social Media zeigt meist nur Extreme. Wir zeigen
+            das Gegenteil: Jeder war mal Anfänger, und genau
+            das darfst du bei uns sein.
+          </p>
+
+          <p class="mission-hervorhebung">
+            Weg vom Silo-Denken, hin zu mehr Gemeinschaft.
+          </p>
+
+        </div>
+
+        <div class="mission-bilder">
+
+          <figure>
+            <img
+              src="bilder/Campus Runner - Vol 9 - 3.jpeg"
+              alt="Gemeinsames Treffen der Campus Runner."
+              loading="lazy">
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/Campus Runner - Vol 20.jpeg"
+              alt="Die Laufcommunity auf dem Campus."
+              loading="lazy">
+          </figure>
+
+        </div>
+
+      </div>
+
     </section>
+
+
+    <!-- So funktioniert's -->
 
     <section id="so-funktionierts">
-      <h2>So funktioniert's</h2>
+
+      <div class="container ablauf-layout">
+
+        <figure class="ablauf-bild">
+
+          <img
+            src="bilder/DSC00443.JPEG"
+            alt="Campus Runner laufen gemeinsam über den Campus. Foto: Mirco Höfer."
+            loading="lazy">
+
+          <figcaption>Foto: Mirco Höfer</figcaption>
+
+        </figure>
+
+        <div class="ablauf-text">
+
+          <h2>So funktioniert's</h2>
+
+          <article class="ablauf-punkt">
+
+            <h3>Ankommen</h3>
+
+            <p>
+              Donnerstag, 16 Uhr, vor der Campelle.
+              Deine Tasche kannst du drinnen lassen.
+              Wir starten mit Warm-up und Gruppenfoto.
+            </p>
+
+          </article>
+
+          <article class="ablauf-punkt">
+
+            <h3>Laufen</h3>
+
+            <p>
+              Zwei Runden um den Campus, je etwa 2 km.
+              Nach jeder Runde kannst du aussteigen.
+              Wer mag, läuft eine dritte.
+            </p>
+
+          </article>
+
+          <article class="ablauf-punkt">
+
+            <h3>Zusammensitzen</h3>
+
+            <p>
+              Ab etwa 17 Uhr gibt es Snacks und Getränke
+              in der Campelle. Hier lernen wir uns
+              richtig kennen.
+            </p>
+
+          </article>
+
+          <a class="button" href="mitlaufen.html">
+            Mehr zum Mitlaufen
+          </a>
+
+        </div>
+
+      </div>
+
     </section>
+
+
+    <!-- Campus Runner in Zahlen -->
 
     <section id="zahlen">
-      <h2>Campus Runner in Zahlen</h2>
+
+      <div class="container">
+
+        <h2>Campus Runner in Zahlen</h2>
+
+        <div class="zahlen-bilder">
+
+          <figure>
+            <img
+              src="bilder/FLDD17528-original.jpeg"
+              alt="Teilnahme der Campus Runner am Flensburg liebt dich Marathon."
+              loading="lazy">
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/IMG_7250.JPG"
+              alt="Einblick in eine gemeinsame Laufveranstaltung."
+              loading="lazy">
+          </figure>
+
+          <figure>
+            <img
+              src="bilder/2026_12_13_TJH_Adventslauf_16.JPG"
+              alt="Campus Runner beim Flensburger Adventlauf. Foto: Tim Jacob Hauswirth."
+              loading="lazy">
+
+            <figcaption>Foto: Tim Jacob Hauswirth</figcaption>
+          </figure>
+
+        </div>
+
+        <div class="zahlenraster">
+
+          <div class="zahlenkarte">
+
+            <span class="zahl">10–15</span>
+
+            <p>Laufende jede Woche</p>
+
+          </div>
+
+          <div class="zahlenkarte">
+
+            <span class="zahl">ca. 70</span>
+
+            <p>Beim ersten Run Rave in Flensburg</p>
+
+          </div>
+
+          <div class="zahlenkarte">
+
+            <span class="zahl">60+</span>
+
+            <p>
+              Laufende in 10 Hochschul-Staffeln beim
+              Flensburg liebt dich Marathon
+            </p>
+
+          </div>
+
+          <div class="zahlenkarte">
+
+            <span class="zahl">55</span>
+
+            <p>Laufende beim 40. Flensburger Adventlauf</p>
+
+          </div>
+
+        </div>
+
+        <a class="button button-hell" href="events.html">
+          Alle Events
+        </a>
+
+      </div>
+
     </section>
 
-    <section id="naechste-events">
-      <h2>Nächste Events</h2>
-    </section>
+
+    <!-- Stimme aus der Community -->
 
     <section id="stimme">
-      <h2>Stimme aus der Community</h2>
+
+      <div class="container">
+
+        <h2>Stimme aus der Community</h2>
+
+        <figure>
+
+          <blockquote>
+
+            <p>
+              „Bei den Campus Runnern habe ich vieles von
+              dem gefunden, was mir sonst fehlt: einen
+              festen, regelmäßigen Termin, Gesellschaft
+              und Gemeinschaft sowie konkrete Ziele.“
+            </p>
+
+          </blockquote>
+
+          <figcaption class="zitatquelle">
+            Finn-Lukas Hoppe, läuft seit dem letzten Semester mit
+          </figcaption>
+
+        </figure>
+
+      </div>
+
     </section>
+
   </main>
 
-  <footer class="fusszeile">
-    <p>Jeden Donnerstag, 16 Uhr, vor der Campelle</p>
-    <ul class="kanaele">
-      <li>E-Mail: asta.sport@stud.hs-flensburg.de</li>
-      <li><a href="#">Instagram</a></li>
-    </ul>
-    <p>Webdesign - Hochschule Flensburg</p>
-  </footer>
+
+  <!-- Footer -->
+
+<footer class="fusszeile">
+
+  <div class="footer-inhalt">
+
+    <div>
+
+      <a class="footer-logo" href="index.html">
+        <img
+          src="bilder/Campus_Runner_Logo_voll_schwarz.svg"
+          alt="Campus Runner – Startseite">
+      </a>
+
+      <p>Jeden Donnerstag, 16 Uhr, vor der Campelle</p>
+
+    </div>
+
+    <div>
+
+      <h2>Kontakt</h2>
+
+      <ul class="kanaele">
+        <li>E-Mail: asta.sport@stud.hs-flensburg.de</li>
+
+        <!-- Instagram-Link später ergänzen -->
+        <li><a href="#">Instagram</a></li>
+      </ul>
+
+    </div>
+
+    <div>
+
+      <h2>Unterstützt durch</h2>
+
+      <!-- Partnerlogos später ergänzen -->
+
+      <p>Hochschule Flensburg</p>
+
+    </div>
+
+  </div>
+
+  <div class="footer-unten">
+
+    <a href="impressum.html">Impressum</a>
+
+    <a href="datenschutz.html">Datenschutz</a>
+
+  </div>
+
+</footer>
+
 </body>
 </html>
